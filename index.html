@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asanjitha Methnuwan Jayasekara | Industrial Project with XR — IPP 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <div class="monogram">AJ</div>
+        <div class="brand-text">
+          <strong>Asanjitha Jayasekara</strong>
+          <span>Industrial Project with XR · IPP 1</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#contributions">Contribution Log</a>
+        <a href="#technical">Technical Deep Dive</a>
+        <a href="#evidence">Evidence Gallery</a>
+        <a href="#reflection">Self-Assessment</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="btn" type="button">Light Mode</button>
+        <button id="printPdf" class="btn btn-primary" type="button">Print / Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-badge">
+            <span class="status-dot"></span>
+            Uppsala University · Group 5 · Sprints 1–3 (27 Oct – 7 Dec 2026)
+          </div>
+          <h1>
+            Industrial XR Telemetry for the
+            <span class="gradient-text">SIF-400 Smart Factory</span>
+          </h1>
+          <p class="hero-lead">
+            Individual Project Portfolio 1 (IPP 1) documenting my end-to-end engineering contributions across
+            Sprints 1–3: evolving from Unity XR starter panel modeling and collaboration tooling into owning
+            the multi-station <strong>OPC UA → Node-RED → InfluxDB → Unity JSON</strong> pipeline for
+            <strong>SIF-405</strong> and <strong>SIF-407</strong> on standalone Meta Quest.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contributions" class="btn btn-primary">Explore Contribution Log</a>
+            <a href="https://xr2026-g5.atlassian.net" target="_blank" rel="noopener" class="btn">Group 5 Jira Board</a>
+            <a href="https://asanjitha97.github.io/portfolio/" target="_blank" rel="noopener" class="btn">Main Portfolio</a>
+          </div>
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <strong>13 / 13</strong>
+              <span>Assigned Jira Items Done</span>
+            </div>
+            <div class="kpi-card">
+              <strong>2 PLCs</strong>
+              <span>SIF-405 &amp; SIF-407 Live</span>
+            </div>
+            <div class="kpi-card">
+              <strong>16 Tags</strong>
+              <span>Verified OPC UA Signals</span>
+            </div>
+            <div class="kpi-card">
+              <strong>31 / 31</strong>
+              <span>Sprint 3 Team Story Pts</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <h2>Asanjitha Methnuwan Jayasekara</h2>
+          <p class="profile-sub">M.Sc. Industrial Analytics · Uppsala University</p>
+          <ul class="meta-list">
+            <li><span>Course</span><strong>Industrial Project with XR (Project 2)</strong></li>
+            <li><span>Deliverable</span><strong>Individual Project Portfolio 1 (IPP 1)</strong></li>
+            <li><span>Team</span><strong>Group 5 (4 members)</strong></li>
+            <li><span>Sprint Reviews</span><strong>S1: 5/5 · S2: 5/5 · S3: 31/31 pts</strong></li>
+            <li><span>Primary Stack</span><strong>OPC UA · Node-RED · InfluxDB · Unity</strong></li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">OPC UA (Prosys)</span>
+            <span class="chip">Node-RED</span>
+            <span class="chip">InfluxDB v2</span>
+            <span class="chip">Unity 6 / Quest</span>
+            <span class="chip">REST / JSON</span>
+            <span class="chip">Scrum / Jira</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 1: INDIVIDUAL CONTRIBUTION TRACKING (4 pts)
+         ================================================================ -->
+    <section id="contributions" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">// 01 · Individual Contribution Tracking (4 pts)</p>
+          <h2>Sprint-by-Sprint Contribution Log &amp; Role Evolution</h2>
+          <p>
+            Built directly from my 13 completed Jira items (descriptions, comments, attachments) and individual notes
+            in Group 5's Sprint 1–3 summaries. Every entry traces to Jira keys, challenges met, solutions applied,
+            and concrete evidence.
+          </p>
+        </div>
+
+        <!-- Role Evolution -->
+        <div class="evolution-grid">
+          <div class="evo-card">
+            <span class="evo-step">SPRINT 1 · ONBOARDING &amp; XR UI</span>
+            <h3>Toolchain &amp; Mock Unity Panels</h3>
+            <p>
+              Installed and wired the local Unity, Node-RED, and InfluxDB toolchain, designed initial mock Unity
+              panels, and learned anchor setup before modeling.
+            </p>
+          </div>
+          <div class="evo-card">
+            <span class="evo-step">SPRINT 2 · COLLABORATION &amp; VERIFICATION</span>
+            <h3>Unity Sync &amp; Live Lab Integration</h3>
+            <p>
+              Evaluated Scene Fusion in Unity 6000.6.7f1 (triggering our team pivot to Unity Version Control),
+              verified InfluxDB-to-JSON consistency, and proved Quest-to-Node-RED lab connectivity.
+            </p>
+          </div>
+          <div class="evo-card">
+            <span class="evo-step">SPRINT 3 · MULTI-STATION DATA &amp; API OWNER</span>
+            <h3>405 &amp; 407 Live, Alarms &amp; History</h3>
+            <p>
+              Owned OPC UA discovery (12 tags on 407 + alarms on 405), multi-signal Node-RED endpoints, InfluxDB
+              verification, alarm/reset payloads, and 120-min history data preparation.
+            </p>
+          </div>
+        </div>
+
+        <!-- Sprint Filter Buttons -->
+        <div class="filter-bar" role="tablist" aria-label="Filter by sprint">
+          <button class="filter-btn active" data-sprint="all" type="button">All Sprints (1–3)</button>
+          <button class="filter-btn" data-sprint="s1" type="button">Sprint 1 (3–9 Nov)</button>
+          <button class="filter-btn" data-sprint="s2" type="button">Sprint 2 (9–20 Nov)</button>
+          <button class="filter-btn" data-sprint="s3" type="button">Sprint 3 (20 Nov–7 Dec)</button>
+        </div>
+
+        <!-- SPRINT 1 -->
+        <article class="sprint-block" data-sprint="s1">
+          <div class="sprint-header">
+            <div>
+              <h3>Sprint 1 — Toolchain Setup &amp; Mock End-to-End Pipeline</h3>
+              <p class="sprint-meta">3–9 November 2026 · Scrum Master: Abdullah Alnashef · Sprint Review Score: 5 / 5</p>
+            </div>
+            <div class="chip-row">
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-25" target="_blank" rel="noopener">SCRUM-25</a>
+              <span class="chip chip-done">Done</span>
+            </div>
+          </div>
+
+          <div class="entry-grid">
+            <div class="entry-card">
+              <div class="entry-top">
+                <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-25" target="_blank" rel="noopener">SCRUM-25</a>
+                <span class="chip chip-done">Done · 5 Nov</span>
+              </div>
+              <h4>Get Used to Unity, Node-RED &amp; InfluxDB + Mock Unity Panels</h4>
+              <p class="entry-detail">
+                <strong>What I did:</strong> Installed and verified Unity, Node-RED, and InfluxDB locally, wired the
+                mock JSON endpoint flow (<code>GET /api/test</code>) to the starter Quest project, and designed the
+                initial mock Unity UI panels for displaying machine values.
+              </p>
+              <p class="entry-detail">
+                <strong>Challenge &amp; Solution:</strong> Halfway through modeling the Unity UI panels, layout
+                elements shifted when resized because anchors had been left at defaults. I reset all UI anchors
+                before finalizing the layout and adopted an "anchors-first" workflow for later XR panels.
+              </p>
+              <p class="entry-detail">
+                <strong>Evidence:</strong> Completed <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-25" target="_blank" rel="noopener">SCRUM-25</a>; Group 5 Sprint 1 Summary (5/5) + Quest mock-value headset captures.
+              </p>
+            </div>
+
+            <div class="entry-card">
+              <div class="entry-top">
+                <span class="chip">Team Sprint 1 Goal</span>
+                <span class="chip chip-done">Delivered</span>
+              </div>
+              <h4>Validating the Full Laptop → Quest Architecture Early</h4>
+              <p class="entry-detail">
+                <strong>What I did:</strong> Participated in testing the end-to-end mock data flow from local
+                Node-RED over HTTP JSON to the standalone Android APK on Meta Quest, confirming editable server
+                address persistence without rebuilding.
+              </p>
+              <p class="entry-detail">
+                <strong>Challenge &amp; Solution:</strong> Early Sprint 1 tasks lacked explicit ownership and point
+                estimates in Jira. In the Sprint 1 retrospective, we agreed to assign every story an owner and
+                story points before starting Sprint 2.
+              </p>
+              <p class="entry-detail">
+                <strong>Evidence:</strong> Sprint 1 Review submission (Attempt 3, 5/5) on Studium.
+              </p>
+            </div>
+          </div>
+
+          <blockquote class="sprint-quote">
+            <strong>Sprint 1 Individual Note:</strong> “Wiring the system ourselves helped me understand how the
+            model worked. I had to change the anchors halfway through modeling, so I learned to set them before I start.”
+          </blockquote>
+        </article>
+
+        <!-- SPRINT 2 -->
+        <article class="sprint-block" data-sprint="s2">
+          <div class="sprint-header">
+            <div>
+              <h3>Sprint 2 — First Live SIF-405 Signal on Standalone Quest</h3>
+              <p class="sprint-meta">9–20 November 2026 · 17 / 17 Story Points · Score: 5 / 5 · PO Feedback: “Good job!👏”</p>
+            </div>
+            <div class="chip-row">
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-29" target="_blank" rel="noopener">SCRUM-29</a>
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-32" target="_blank" rel="noopener">SCRUM-32</a>
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-40" target="_blank" rel="noopener">SCRUM-40</a>
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-42" target="_blank" rel="noopener">SCRUM-42</a>
+            </div>
+          </div>
+
+          <div class="entry-grid">
+            <div class="entry-card">
+              <div class="entry-top">
+                <div>
+                  <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-32" target="_blank" rel="noopener">SCRUM-32</a>
+                  <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-42" target="_blank" rel="noopener">SCRUM-42</a>
+                </div>
+                <span class="chip chip-done">Done · 11–12 Nov</span>
+              </div>
+              <h4>Unity Collaboration Tooling: Scene Fusion Evaluation &amp; Pivot</h4>
+              <p class="entry-detail">
+                <strong>What I did:</strong> Created an isolated test copy of our Unity <code>6000.6.7f1</code>
+                project, downloaded Scene Fusion 2, forced package import, verified zero console errors, and
+                coordinated two-person sync testing with Eiríkur.
+              </p>
+              <p class="entry-detail">
+                <strong>Challenge &amp; Solution:</strong> Although Scene Fusion imported cleanly on my machine
+                despite only listing support up to Unity 6.5, multi-user sync failed to connect for all teammates.
+                We documented the exact blocker on <code>SCRUM-32</code> and pivoted cleanly to <strong>Unity Version
+                Control</strong> so all four members could collaborate reliably.
+              </p>
+              <p class="entry-detail">
+                <strong>Evidence:</strong> Detailed Jira comments on <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-32" target="_blank" rel="noopener">SCRUM-32</a> &amp; <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-42" target="_blank" rel="noopener">SCRUM-42</a>; Confluence Sprint 2 doc.
+              </p>
+            </div>
+
+            <div class="entry-card">
+              <div class="entry-top">
+                <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-29" target="_blank" rel="noopener">SCRUM-29</a>
+                <span class="chip chip-done">Done · 16 Nov</span>
+              </div>
+              <h4>Store SIF-405 Samples in InfluxDB &amp; Verify Live JSON Match</h4>
+              <p class="entry-detail">
+                <strong>What I did:</strong> Cross-checked that live responses from <code>GET /api/station/live</code>
+                matched the exact values and UTC timestamps stored in InfluxDB v2 (<code>sif405</code> measurement)
+                from the Node-RED OPC UA normalizer.
+              </p>
+              <p class="entry-detail">
+                <strong>Challenge &amp; Solution:</strong> Verifying alignment across OPC UA, InfluxDB, and HTTP JSON
+                required matching UTC timestamps (e.g. <code>idle_time = 762 s</code>) and ensuring stale samples
+                (&gt;10 s) returned HTTP <code>503</code> instead of misleading cached numbers.
+              </p>
+              <p class="entry-detail">
+                <strong>Evidence:</strong> Jira attachments on <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-29" target="_blank" rel="noopener">SCRUM-29</a>: <code>2-values-time.png</code>, <code>node-to-influx.png</code>, <code>flows (1).json</code>.
+              </p>
+            </div>
+
+            <div class="entry-card">
+              <div class="entry-top">
+                <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-40" target="_blank" rel="noopener">SCRUM-40</a>
+                <span class="chip chip-done">Done · 19 Nov</span>
+              </div>
+              <h4>Verify Quest-to-Node-RED Lab Network Connectivity</h4>
+              <p class="entry-detail">
+                <strong>What I did:</strong> Placed the Meta Quest headset and Node-RED server laptop on the lab
+                network, opened <code>/api/station/live</code> directly in the Quest browser, confirmed live
+                SIF-405 values updated after machine changes, and recorded the working server IP for Unity.
+              </p>
+              <p class="entry-detail">
+                <strong>Challenge &amp; Solution:</strong> Distinguishing network/firewall blocks from Unity JSON
+                parsing issues in the lab is slow. Proving raw HTTP JSON access in the Quest browser first isolated
+                the network layer and unblocked the final Quest APK demo.
+              </p>
+              <p class="entry-detail">
+                <strong>Evidence:</strong> Completed <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-40" target="_blank" rel="noopener">SCRUM-40</a> (under <code>SCRUM-31</code>); Sprint 2 Summary (5/5).
+              </p>
+            </div>
+          </div>
+
+          <blockquote class="sprint-quote">
+            <strong>Sprint 2 Individual Note:</strong> “I set up Scene Fusion in a test copy of the project, checked
+            that the JSON response matched InfluxDB, and verified the connection from the Quest to Node-RED in the lab.
+            I learned that a package that imports cleanly is not the same as one that works for the whole team.”
+          </blockquote>
+        </article>
+
+        <!-- SPRINT 3 -->
+        <article class="sprint-block" data-sprint="s3">
+          <div class="sprint-header">
+            <div>
+              <h3>Sprint 3 — Multi-Station Live Data (405 &amp; 407), Alarms &amp; History</h3>
+              <p class="sprint-meta">20 November – 7 December 2026 · 31 / 31 Story Points (8/8 Items + Both Stretch Goals Done)</p>
+            </div>
+            <div class="chip-row">
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-65" target="_blank" rel="noopener">SCRUM-65</a>
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-68" target="_blank" rel="noopener">SCRUM-68</a>
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-50" target="_blank" rel="noopener">SCRUM-50</a>
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-56" target="_blank" rel="noopener">SCRUM-56</a>
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-57" target="_blank" rel="noopener">SCRUM-57</a>
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-51" target="_blank" rel="noopener">SCRUM-51</a>
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-63" target="_blank" rel="noopener">SCRUM-63</a>
+              <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-54" target="_blank" rel="noopener">SCRUM-54</a>
+            </div>
+          </div>
+
+          <div class="entry-grid">
+            <div class="entry-card">
+              <div class="entry-top">
+                <div>
+                  <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-65" target="_blank" rel="noopener">SCRUM-65</a>
+                  <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-68" target="_blank" rel="noopener">SCRUM-68</a>
+                </div>
+                <span class="chip chip-done">Done · 26 Nov</span>
+              </div>
+              <h4>SIF-407 OPC UA Discovery (12 Tags) &amp; Live-vs-InfluxDB Audit</h4>
+              <p class="entry-detail">
+                <strong>What I did:</strong> Connected to SIF-407 (<code>opc.tcp://130.130.130.7:4840</code>, Siemens
+                S7-1500) in Prosys, documented all 12 exact NodeIds (<code>ns=3;s="MESCommunication"."..."</code>),
+                data types, units, and live samples (status, OEE timers/units, and power metrics), handed them to
+                Eiríkur, and verified all 12 signals matched between live JSON (<code>/sif407</code>) and InfluxDB.
+              </p>
+              <p class="entry-detail">
+                <strong>Challenge &amp; Solution:</strong> SIF-407 uses a completely different OPC UA namespace and
+                quoted identifier syntax than SIF-405, plus PLC floats returned noisy decimals (e.g.
+                <code>0.3400000035762787</code>). Documenting exact types/units upfront and auditing all 12 signals
+                individually eliminated downstream parsing mismatches.
+              </p>
+              <p class="entry-detail">
+                <strong>Evidence:</strong> Verified 12-tag table on <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-65" target="_blank" rel="noopener">SCRUM-65</a>; 13 InfluxDB/live verification screenshots attached on <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-68" target="_blank" rel="noopener">SCRUM-68</a>.
+              </p>
+            </div>
+
+            <div class="entry-card">
+              <div class="entry-top">
+                <div>
+                  <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-50" target="_blank" rel="noopener">SCRUM-50</a>
+                  <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-56" target="_blank" rel="noopener">SCRUM-56</a>
+                </div>
+                <span class="chip chip-done">Done · 1 Dec</span>
+              </div>
+              <h4>Store &amp; Publish All 4 Chosen SIF-405 Live Readings</h4>
+              <p class="entry-detail">
+                <strong>What I did:</strong> Wired Ted's 4 verified SIF-405 NodeIds from <code>SCRUM-55</code>
+                (<code>MES_bBusy</code>, <code>MESPAOEE_udiIdleTime</code>, <code>MES_bAlarm</code>,
+                <code>MES_iAlarmCode</code>) into Node-RED (<code>SIF-405 Data (Sprint 3)</code> +
+                <code>SIF-405 API (Sprint 3)</code>), stored them in InfluxDB (<code>station-data</code> /
+                <code>sif405</code>), and updated <code>GET /api/station/live</code> to serve all four fields.
+              </p>
+              <p class="entry-detail">
+                <strong>Challenge &amp; Solution:</strong> The Sprint 2 API function nodes silently dropped
+                <code>alarm</code> and <code>alarm_code</code>, and older disabled/enabled tabs risked endpoint
+                collisions. I extended <code>Store latest SIF-405 reading</code> and <code>Return latest reading or
+                503</code> with 10 s freshness checks for all four keys and disabled legacy tabs before exporting.
+              </p>
+              <p class="entry-detail">
+                <strong>Evidence:</strong> Attached <code>flows-scrum56.json</code>, <code>sif405-live.json</code>, and <code>SIF405_query.csv</code> on <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-56" target="_blank" rel="noopener">SCRUM-56</a> &amp; <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-50" target="_blank" rel="noopener">SCRUM-50</a>.
+              </p>
+            </div>
+
+            <div class="entry-card">
+              <div class="entry-top">
+                <div>
+                  <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-57" target="_blank" rel="noopener">SCRUM-57</a>
+                  <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-51" target="_blank" rel="noopener">SCRUM-51</a>
+                </div>
+                <span class="chip chip-done">Done · 30 Nov / 4 Dec</span>
+              </div>
+              <h4>Prepare SIF-405 History Data &amp; Verify 30 / 120-Min Windows</h4>
+              <p class="entry-detail">
+                <strong>What I did:</strong> Recorded live SIF-405 <code>busy</code> transitions and
+                <code>idle_time</code> in the lab (316 rows on 30 Nov + 656 rows on 1 Dec) to unblock Ted's
+                <code>SCRUM-70</code> history calculations. Then generated and loaded a gap-free 120-minute (1 Hz,
+                28,824-row) synthetic square-cap dataset (refill alarm every 21 caps) into local InfluxDB and
+                verified <code>GET /api/station/history</code> for both 30- and 120-minute windows.
+              </p>
+              <p class="entry-detail">
+                <strong>Challenge &amp; Solution:</strong> Raw Data Explorer CSVs used 10 s mean downsampling
+                (creating fractional <code>busy</code> values like <code>0.4</code>/<code>0.7</code> that the 5 s
+                gap parser classified as <code>unknown</code>), and overlapping timestamps interleaved real and
+                synthetic states. Writing 1 Hz Line Protocol (<code>precision=ms</code>) to a clean window
+                eliminated all <code>unknown</code> gaps (<code>unknownSeconds = 0</code>).
+              </p>
+              <p class="entry-detail">
+                <strong>Evidence:</strong> <code>flows.json</code> + <code>query (...).csv</code> on <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-57" target="_blank" rel="noopener">SCRUM-57</a>; live 30 m &amp; 120 m verified API outputs for <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-51" target="_blank" rel="noopener">SCRUM-51</a>.
+              </p>
+            </div>
+
+            <div class="entry-card">
+              <div class="entry-top">
+                <div>
+                  <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-63" target="_blank" rel="noopener">SCRUM-63</a>
+                  <a class="chip chip-jira" href="https://xr2026-g5.atlassian.net/browse/SCRUM-54" target="_blank" rel="noopener">SCRUM-54</a>
+                </div>
+                <span class="chip chip-done">Done · 1 / 6 Dec</span>
+              </div>
+              <h4>Verify &amp; Expose Live Alarm / Reset Payloads (405 &amp; 407)</h4>
+              <p class="entry-detail">
+                <strong>What I did:</strong> Triggered live E-Stop and reset sequences on both SIF-405 and SIF-407
+                in the lab, documented alarm code meanings (<code>0</code> = clear, <code>58</code> = E-Stop active,
+                <code>48 / 51 / 45</code> = resetting sequence), and captured live JSON payloads from both
+                <code>/api/station/live</code> and <code>/sif407</code> for Unity's alarm banner (<code>SCRUM-64</code>).
+              </p>
+              <p class="entry-detail">
+                <strong>Challenge &amp; Solution:</strong> SIF-407's reset transition was too brief to reliably catch
+                on 1 s polling, while SIF-405 cycled through multiple transient reset codes (<code>48/51/45</code>).
+                Documenting both behaviors in Jira ensured Unity's alarm UI treats any non-zero code as active and
+                clears cleanly on <code>alarm: 0</code>.
+              </p>
+              <p class="entry-detail">
+                <strong>Evidence:</strong> Attached <code>sif405-alarm.json</code>, <code>sif405-reset.json</code>, <code>sif407-alarm.json</code>, <code>sif407-reset.json</code> on <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-63" target="_blank" rel="noopener">SCRUM-63</a> (under <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-54" target="_blank" rel="noopener">SCRUM-54</a>).
+              </p>
+            </div>
+          </div>
+
+          <blockquote class="sprint-quote">
+            <strong>Sprint 3 Individual Note:</strong> “Worked in the OPC UA, Node-RED, and InfluxDB layers
+            (SCRUM-65, SCRUM-50, SCRUM-56, SCRUM-57, SCRUM-63, SCRUM-68): verified SIF-407 NodeIds in Prosys, stored
+            and published SIF-405 and SIF-407 live readings, prepared SIF-405 history data, and exposed alarm/reset
+            payloads. I learned how consistent signal schemas and InfluxDB verification keep multi-station pipelines reliable.”
+          </blockquote>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 2: TECHNICAL CONTRIBUTION DEEP DIVE (3 pts)
+         ================================================================ -->
+    <section id="technical" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">// 02 · Technical Contribution Deep Dive (3 pts)</p>
+          <h2>Bridging Heterogeneous Industrial PLCs (SIF-405 &amp; SIF-407) to Standalone Meta Quest XR</h2>
+          <p>
+            An in-depth look at the cross-layer architecture connecting the physical SIF-400 factory floor
+            (OPC UA → Node-RED → InfluxDB v2) to our standalone Unity XR headset application—including the
+            engineering problems solved, alternatives weighed, and verified outputs.
+          </p>
+        </div>
+
+        <!-- Architecture SVG -->
+        <div class="card">
+          <h3>End-to-End Multi-Station Architecture (Data Layer ↔ XR App)</h3>
+          <p class="entry-detail">
+            The core engineering challenge was unifying two different industrial controllers—<strong>SIF-405 (B&amp;R
+            PLC)</strong> and <strong>SIF-407 (Siemens S7-1500)</strong>—into a reliable, headset-safe JSON API
+            that handles live status, emergency-stop alarms, and 30-/120-minute InfluxDB history without freezing
+            the standalone Quest UI when a machine disconnects.
+          </p>
+          <div class="diagram-wrap">
+            <svg viewBox="0 0 980 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SIF-400 XR Telemetry Pipeline Architecture">
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+                </marker>
+                <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#818cf8" />
+                </marker>
+              </defs>
+
+              <!-- PLC Boxes -->
+              <rect x="14" y="24" width="205" height="96" rx="12" fill="#111827" stroke="#38bdf8" stroke-width="1.6"/>
+              <text x="28" y="50" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">SIF-405 (B&amp;R PLC)</text>
+              <text x="28" y="70" fill="#f1f5f9" font-family="JetBrains Mono, monospace" font-size="10">opc.tcp://130.130.130.5:4840</text>
+              <text x="28" y="89" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="11">4 tags: ns=6;s=::AsGlobalPV:*</text>
+              <text x="28" y="106" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">busy, idle_time, alarm, alarm_code</text>
+
+              <rect x="14" y="156" width="205" height="96" rx="12" fill="#111827" stroke="#818cf8" stroke-width="1.6"/>
+              <text x="28" y="182" fill="#818cf8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">SIF-407 (Siemens S7-1500)</text>
+              <text x="28" y="202" fill="#f1f5f9" font-family="JetBrains Mono, monospace" font-size="10">opc.tcp://130.130.130.7:4840</text>
+              <text x="28" y="221" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="11">12 tags: ns=3;s="MESComm..."</text>
+              <text x="28" y="238" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">Status, Alarms, OEE &amp; Power (W/A/V)</text>
+
+              <!-- Node-RED -->
+              <rect x="275" y="24" width="235" height="228" rx="14" fill="#1a2234" stroke="#38bdf8" stroke-width="1.6"/>
+              <text x="293" y="50" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">Node-RED (:1880)</text>
+              <rect x="291" y="64" width="203" height="52" rx="8" fill="#111827" stroke="#243046"/>
+              <text x="303" y="85" fill="#f1f5f9" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="600">1 Hz Poll &amp; Normalizer</text>
+              <text x="303" y="103" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">Status filter · Bool→1/0 · UTC ISO</text>
+
+              <rect x="291" y="128" width="203" height="52" rx="8" fill="#111827" stroke="#243046"/>
+              <text x="303" y="149" fill="#f1f5f9" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="600">Live JSON APIs (10s TTL)</text>
+              <text x="303" y="167" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="10">/api/station/live · /sif407</text>
+
+              <rect x="291" y="190" width="203" height="48" rx="8" fill="#111827" stroke="#243046"/>
+              <text x="303" y="210" fill="#f1f5f9" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="600">History API (30 / 120m)</text>
+              <text x="303" y="227" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="10">/api/station/history (Flux)</text>
+
+              <!-- InfluxDB -->
+              <rect x="565" y="24" width="170" height="100" rx="12" fill="#111827" stroke="#34d399" stroke-width="1.6"/>
+              <text x="580" y="50" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">InfluxDB v2 (:8086)</text>
+              <text x="580" y="72" fill="#f1f5f9" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Org: Amj · Bucket: station-data</text>
+              <text x="580" y="92" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10">sif405 (4 signals, 1 Hz)</text>
+              <text x="580" y="109" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10">sif407 (12 signals, 1 Hz)</text>
+
+              <!-- Meta Quest -->
+              <rect x="780" y="74" width="186" height="162" rx="14" fill="#1a2234" stroke="#818cf8" stroke-width="1.8"/>
+              <text x="796" y="102" fill="#818cf8" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">Meta Quest (Unity 6)</text>
+              <text x="796" y="126" fill="#f1f5f9" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">• Station selector (405/407)</text>
+              <text x="796" y="148" fill="#f1f5f9" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">• Live KPIs &amp; UNAVAILABLE</text>
+              <text x="796" y="170" fill="#f1f5f9" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">• Active Alarm Notices</text>
+              <text x="796" y="192" fill="#f1f5f9" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">• 30 &amp; 120-min History UI</text>
+              <text x="796" y="218" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9.5">Editable IP · 200 / 503 safe</text>
+
+              <!-- Connectors -->
+              <line x1="219" y1="72" x2="273" y2="85" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow)"/>
+              <line x1="219" y1="204" x2="273" y2="100" stroke="#818cf8" stroke-width="1.8" marker-end="url(#arrow2)"/>
+              <line x1="510" y1="84" x2="563" y2="74" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow)"/>
+              <path d="M 650 124 L 650 214 L 512 214" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+              <line x1="510" y1="154" x2="778" y2="145" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow)"/>
+              <line x1="510" y1="214" x2="778" y2="190" stroke="#818cf8" stroke-width="1.8" marker-end="url(#arrow2)"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Code & Payload Evidence -->
+        <div class="two-col" style="margin-bottom: 20px;">
+          <div class="card" style="margin-bottom: 0;">
+            <h3>Freshness-Checked JSON API (<code>SCRUM-56</code> / <code>SCRUM-63</code>)</h3>
+            <p class="entry-detail" style="margin-bottom: 12px;">
+              In <code>SIF-405 API (Sprint 3)</code>, each signal is validated against a 10-second TTL so Unity
+              receives HTTP <code>503</code> on machine dropout instead of frozen stale telemetry:
+            </p>
+            <pre class="code-block">const sample = flow.get('scrum37Reading');
+const now = Date.now();
+const ageMs = sample ? now - Date.parse(sample.ts) : Infinity;
+const available = Number.isFinite(ageMs) &amp;&amp; ageMs &gt;= 0 &amp;&amp; ageMs &lt;= 10000;
+msg.statusCode = available ? 200 : 503;
+if (available) {
+  const out = { station: sample.station, signal: sample.signal,
+                value: sample.value, ts: sample.ts };
+  const busy = flow.get('scrum37Busy');
+  if (busy &amp;&amp; now - Date.parse(busy.ts) &lt;= 10000) out.busy = busy.value;
+  const alarm = flow.get('scrum37Alarm');
+  if (alarm &amp;&amp; now - Date.parse(alarm.ts) &lt;= 10000) out.alarm = alarm.value;
+  const code = flow.get('scrum37AlarmCode');
+  if (code &amp;&amp; now - Date.parse(code.ts) &lt;= 10000) out.alarm_code = code.value;
+  msg.payload = out;
+} else {
+  msg.payload = { error: 'unavailable' };
+}</pre>
+          </div>
+
+          <div class="card" style="margin-bottom: 0;">
+            <h3>Verified Live Lab Payloads (405 &amp; 407)</h3>
+            <p class="entry-detail" style="margin-bottom: 12px;">
+              Captured live in the lab from <code>GET /api/station/live</code> (<code>sif405-live.json</code>) and
+              <code>GET /sif407</code> (<code>sif407-live-response-2026-11-26.json</code>):
+            </p>
+            <pre class="code-block">// SIF-405 live JSON (SCRUM-56 — 2026-12-01)
+{
+  "station": "SIF-405",
+  "signal": "idle_time",
+  "value": 222,
+  "ts": "2026-12-01T16:06:55.175Z",
+  "busy": 0,
+  "alarm": 0,
+  "alarm_code": 0
+}
+
+// Alarm codes verified in Prosys &amp; Node-RED (SCRUM-63):
+//   0            -&gt; Clear / Normal (alarm: 0)
+//   58           -&gt; E-Stop pressed (alarm: 1)
+//   48 / 51 / 45 -&gt; Resetting sequence on SIF-405</pre>
+          </div>
+        </div>
+
+        <!-- 120-min History Validation -->
+        <div class="card">
+          <h3>120-Minute History Verification &amp; State Breakdown (<code>SCRUM-57</code> / <code>SCRUM-51</code>)</h3>
+          <p class="entry-detail">
+            To validate Unity's 30- and 120-minute history views end-to-end without the 18-minute lab gap or
+            InfluxDB's 10 s mean-downsampling artifacts, I generated a realistic 1 Hz (28,824-row) square-cap dataset
+            (4 feeder-empty refills after every 21 caps, varied 2–4 min refill durations), loaded it into
+            <code>station-data</code> via Line Protocol (<code>HTTP 204</code>), and verified
+            <code>GET /api/station/history</code> returned <strong><code>unknownSeconds: 0</code></strong> for both
+            windows (19 busy starts / 30 min; 79 busy starts / 120 min).
+          </p>
+          <div class="state-bar" aria-label="120-minute machine state distribution">
+            <div class="seg-busy" style="width: 49.25%;" title="Busy: 59.10 min (49.25%)"></div>
+            <div class="seg-idle" style="width: 40.53%;" title="Idle: 48.63 min (40.53%)"></div>
+            <div class="seg-alarm" style="width: 9.51%;" title="Alarm (code 58): 11.42 min (9.51%)"></div>
+            <div class="seg-reset" style="width: 0.71%;" title="Resetting (code 45): 0.85 min (0.71%)"></div>
+          </div>
+          <div class="legend-row">
+            <span class="legend-item"><span class="swatch seg-busy"></span><strong>Busy:</strong> 59.10 min (49.25%)</span>
+            <span class="legend-item"><span class="swatch seg-idle"></span><strong>Idle:</strong> 48.63 min (40.53%)</span>
+            <span class="legend-item"><span class="swatch seg-alarm"></span><strong>Alarm (58):</strong> 11.42 min (9.51%)</span>
+            <span class="legend-item"><span class="swatch seg-reset"></span><strong>Resetting (45):</strong> 0.85 min (0.71%)</span>
+            <span class="legend-item"><strong>Unknown:</strong> 0.00 min (0%)</span>
+          </div>
+        </div>
+
+        <!-- Alternatives Considered Table -->
+        <div class="card">
+          <h3>Design Alternatives Considered &amp; Trade-Offs</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Decision Area</th>
+                  <th>Alternative Considered</th>
+                  <th>Chosen Solution</th>
+                  <th>Engineering Reasoning</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Unity Collaboration</strong><br/><span class="mono">SCRUM-32 / 42</span></td>
+                  <td>Scene Fusion 2 real-time scene sync</td>
+                  <td><strong>Unity Version Control</strong></td>
+                  <td>Scene Fusion imported cleanly on Unity 6000.6.7f1 locally but failed multi-user connections across laptops; UVCS worked reliably for all 4 members.</td>
+                </tr>
+                <tr>
+                  <td><strong>OPC UA Ingestion</strong><br/><span class="mono">SCRUM-56 / 57</span></td>
+                  <td>Event-driven OPC UA subscriptions</td>
+                  <td><strong>1 Hz Polling + Normalizer</strong></td>
+                  <td><code>SIF-405 History</code> uses a 5 s <code>maxGapSeconds</code> coverage rule; 1 Hz polling guarantees steady timestamps so stationary states aren't marked <code>unknown</code>.</td>
+                </tr>
+                <tr>
+                  <td><strong>SIF-405 JSON Schema</strong><br/><span class="mono">SCRUM-56 / 63</span></td>
+                  <td>Replace <code>/api/station/live</code> with <code>readings[]</code> array</td>
+                  <td><strong>Extend flat JSON in-place</strong></td>
+                  <td>Preserved backwards compatibility with Abdullah's Sprint 2 Unity parser (<code>IdleTimeParser</code>) while cleanly adding <code>busy</code>, <code>alarm</code>, and <code>alarm_code</code>.</td>
+                </tr>
+                <tr>
+                  <td><strong>History Verification</strong><br/><span class="mono">SCRUM-57 / 51</span></td>
+                  <td>Replay 10 s mean-downsampled Data Explorer CSV</td>
+                  <td><strong>1 Hz Line Protocol (<code>ms</code>) on clean window</strong></td>
+                  <td>Mean downsampling produced fractional <code>busy</code> values (0.4, 0.7) parsed as <code>unknown</code>; raw 1 Hz Line Protocol avoided interleaving with prior lab data and yielded 0 s unknown.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 3: VISUAL EVIDENCE GALLERY
+         ================================================================ -->
+    <section id="evidence" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">// 03 · Visual Evidence Gallery</p>
+          <h2>Node-RED Flows, Prosys OPC UA Discovery &amp; InfluxDB Verification</h2>
+          <p>Click any capture to inspect full resolution. All captures come directly from our lab runs and local Node-RED / InfluxDB verification.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="evidence-card">
+            <img src="assets/nodered-sif405-data.jpg" alt="SIF-405 Data Sprint 3 Node-RED flow" />
+            <figcaption class="evidence-caption">
+              <strong>SIF-405 Data (Sprint 3) Flow · SCRUM-56 / 57</strong>
+              <span>4 OPC UA Items → OPC UA Client → Normalizer → InfluxDB &amp; Link Out</span>
+            </figcaption>
+          </figure>
+
+          <figure class="evidence-card">
+            <img src="assets/nodered-sif405-api.png" alt="SIF-405 API Sprint 3 Node-RED flow" />
+            <figcaption class="evidence-caption">
+              <strong>SIF-405 API (Sprint 3) · SCRUM-56 / 63</strong>
+              <span><code>GET /api/station/live</code> with 10 s freshness check &amp; 503 fallback</span>
+            </figcaption>
+          </figure>
+
+          <figure class="evidence-card">
+            <img src="assets/nodered-api-code.png" alt="Return latest reading or 503 JavaScript code" />
+            <figcaption class="evidence-caption">
+              <strong>API Freshness &amp; Alarm Code · SCRUM-56 / 63</strong>
+              <span>Exposes <code>idle_time</code>, <code>busy</code>, <code>alarm</code>, and <code>alarm_code</code></span>
+            </figcaption>
+          </figure>
+
+          <figure class="evidence-card">
+            <img src="assets/nodered-sif407.jpg" alt="SIF-407 12-node Node-RED flow" />
+            <figcaption class="evidence-caption">
+              <strong>SIF-407 12-Signal Pipeline · SCRUM-65 / 68</strong>
+              <span>All 12 Siemens S7-1500 tags mapped to <code>/sif407</code> &amp; InfluxDB</span>
+            </figcaption>
+          </figure>
+
+          <figure class="evidence-card">
+            <img src="assets/prosys-sif405-nodes.jpg" alt="Prosys OPC UA Browser showing SIF-405 nodes" />
+            <figcaption class="evidence-caption">
+              <strong>Prosys OPC UA Browser (SIF-405) · SCRUM-63</strong>
+              <span>Live tag discovery including <code>MES_bAlarm</code>, <code>MES_bBusy</code>, <code>MES_iAlarmCode</code></span>
+            </figcaption>
+          </figure>
+
+          <figure class="evidence-card">
+            <img src="assets/scrum68-overview.png" alt="SCRUM-68 live JSON vs InfluxDB verification overview" />
+            <figcaption class="evidence-caption">
+              <strong>SIF-407 Live vs. Stored Check · SCRUM-68</strong>
+              <span>End-to-end verification of timestamps, units, and data types</span>
+            </figcaption>
+          </figure>
+
+          <figure class="evidence-card">
+            <img src="assets/scrum68-busy.png" alt="InfluxDB busy signal verification" />
+            <figcaption class="evidence-caption">
+              <strong>InfluxDB Verification: <code>busy</code> · SCRUM-68</strong>
+              <span>Confirmed binary state storage and UTC timestamps</span>
+            </figcaption>
+          </figure>
+
+          <figure class="evidence-card">
+            <img src="assets/scrum68-idle-time.png" alt="InfluxDB idle_time signal verification" />
+            <figcaption class="evidence-caption">
+              <strong>InfluxDB Verification: <code>idle_time</code> · SCRUM-68</strong>
+              <span>Confirmed continuous idle counter stored in seconds</span>
+            </figcaption>
+          </figure>
+
+          <figure class="evidence-card">
+            <img src="assets/scrum68-alarm-code.png" alt="InfluxDB alarm_code signal verification" />
+            <figcaption class="evidence-caption">
+              <strong>InfluxDB Verification: <code>alarm_code</code> · SCRUM-68</strong>
+              <span>Matched Byte alarm code values across live JSON &amp; InfluxDB</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SECTION 4: SELF-ASSESSMENT & SPRINT 4 PLAN (3 pts)
+         ================================================================ -->
+    <section id="reflection" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">// 04 · Self-Assessment &amp; Sprint 4 Plan (3 pts)</p>
+          <h2>Reflection, Lessons Learned &amp; Concrete Plan for Sprint 4</h2>
+          <p>
+            Grounded in my individual experience across Sprints 1–3 and directly incorporating feedback from
+            Group 5's Sprint 2 &amp; Sprint 3 retrospectives and Product Owner reviews.
+          </p>
+        </div>
+
+        <div class="reflection-grid">
+          <div class="reflection-card">
+            <h3>What Went Well &amp; Why</h3>
+            <ul>
+              <li>
+                <strong>Consistent cross-station conventions:</strong> Standardizing UTC ISO timestamps,
+                <code>1/0</code> booleans, and InfluxDB tags (<code>station</code>, <code>signal</code>) across both
+                SIF-405 and SIF-407 made lab verification fast and kept downstream Unity integration clean.
+              </li>
+              <li>
+                <strong>Mock-first prep before lab visits:</strong> Wiring and testing Node-RED flows and JSON
+                contracts locally before entering the lab let data and XR tracks run in parallel, helping our team
+                scale from <strong>17/17 points (Sprint 2, 5/5)</strong> to <strong>31/31 points (Sprint 3)</strong>.
+              </li>
+              <li>
+                <strong>Stronger Jira evidence discipline:</strong> Acting on our Sprint 2 retro, I attached
+                exported flows, live JSON payloads, and CSV/InfluxDB screenshots directly to every Sprint 3 ticket
+                (<code>SCRUM-50</code>, <code>56</code>, <code>57</code>, <code>63</code>, <code>65</code>, <code>68</code>).
+              </li>
+            </ul>
+          </div>
+
+          <div class="reflection-card">
+            <h3>What Was Difficult &amp; Why</h3>
+            <ul>
+              <li>
+                <strong>Tooling risk in Unity (Sprint 1–2):</strong> Re-anchoring Unity panels mid-modeling
+                (Sprint 1) and discovering Scene Fusion couldn't connect for every teammate despite a clean local
+                import (<code>SCRUM-32</code>) taught me to validate tools across the whole team before relying on them.
+              </li>
+              <li>
+                <strong>Transient lab states (Sprint 3):</strong> Capturing short resetting alarm codes
+                (<code>48/51/45</code> on 405; very brief reset on 407) with 1 s polling was tricky, and lab
+                verification became denser when integrating two stations, alarms, and history simultaneously.
+              </li>
+              <li>
+                <strong>History downsampling &amp; gap sensitivity:</strong> InfluxDB Data Explorer's default 10 s
+                mean aggregation turned binary <code>busy</code> transitions into decimals (<code>0.4</code>), which
+                triggered <code>unknown</code> states in the 5 s history parser until we switched to raw 1 Hz Line
+                Protocol.
+              </li>
+            </ul>
+          </div>
+
+          <div class="reflection-card">
+            <h3>Concrete Plan for Sprint 4</h3>
+            <ul>
+              <li>
+                <strong>Run our first structured lab user test:</strong> Directly addressing our Sprint 3 retro gap
+                (<em>“we have not yet run structured user testing”</em>), I will help run a scripted lab test with
+                real operators evaluating live 405/407 switching, alarm recognition, and 30/120-min history clarity.
+              </li>
+              <li>
+                <strong>Respect the 31-point velocity ceiling &amp; polish early:</strong> Avoid cramming lab
+                verification into the final days by locking demo flows, Quest recordings, and InfluxDB credentials
+                (via environment variables, never hardcoded tokens) in week 1 of Sprint 4.
+              </li>
+              <li>
+                <strong>Evaluate 12-signal parity for SIF-405:</strong> All 12 SIF-407 tags already exist on the
+                SIF-405 PLC; if Sprint 4 capacity allows after user testing, coordinate with Abdullah to align 405
+                with 407's OEE/energy telemetry without breaking <code>/api/station/live</code>.
+              </li>
+              <li>
+                <strong>Act on IPP 1 peer reviews for IPP 2:</strong> Incorporate feedback from both peer reviews
+                (due 14 Dec) and document Sprint 4 user-test outcomes and final demo evidence in IPP 2.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Evidence image preview">
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-bar">
+        <strong id="lightboxTitle"></strong>
+        <button id="lightboxClose" class="btn" type="button">Close (Esc)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Asanjitha Methnuwan Jayasekara · Uppsala University · Industrial Project with XR (Group 5)</span>
+      <span>
+        <a href="https://asanjitha97.github.io/portfolio/" target="_blank" rel="noopener">Main Portfolio</a> ·
+        <a href="https://xr2026-g5.atlassian.net" target="_blank" rel="noopener">Group 5 Jira</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

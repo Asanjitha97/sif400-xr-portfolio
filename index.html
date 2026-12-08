@@ -806,23 +806,28 @@ if (available) {
             <h3>Concrete Plan for Sprint 4</h3>
             <ul>
               <li>
-                <strong>Run our first structured lab user test:</strong> Directly addressing our Sprint 3 retro gap
-                (<em>“we have not yet run structured user testing”</em>), I will help run a scripted lab test with
-                real operators evaluating live 405/407 switching, alarm recognition, and 30/120-min history clarity.
+                <strong>Expand SIF-405 with feeder PLC &amp; SMC HMI API data (<a href="https://xr2026-g5.atlassian.net/browse/SCRUM-71" target="_blank" rel="noopener">SCRUM-71</a>):</strong>
+                Acting directly on Kaveh's Sprint 3 review feedback, I will verify live SIF-405 feeder OPC UA NodeIds in
+                Prosys (<code>SCRUM-72</code>), poll the SMC HMI API (<code>/api/Inventory</code>) in Node-RED with clean
+                timeout handling (<code>SCRUM-73</code>), and merge both sources into <code>/api/station/live</code> and
+                InfluxDB (<code>SCRUM-74</code>).
               </li>
               <li>
-                <strong>Respect the 31-point velocity ceiling &amp; polish early:</strong> Avoid cramming lab
-                verification into the final days by locking demo flows, Quest recordings, and InfluxDB credentials
-                (via environment variables, never hardcoded tokens) in week 1 of Sprint 4.
+                <strong>Unify Node-RED &amp; InfluxDB on one demo server laptop (<a href="https://xr2026-g5.atlassian.net/browse/SCRUM-75" target="_blank" rel="noopener">SCRUM-75</a>):</strong>
+                Consolidate all active 405 live, 407 live, alarm, and history tabs onto a single demo server with
+                environment-variable tokens (<code>SCRUM-76</code>), export a token-free unified <code>flows.json</code>
+                with team restore notes (<code>SCRUM-78</code>), and verify Quest port <code>1880</code> access.
               </li>
               <li>
-                <strong>Evaluate 12-signal parity for SIF-405:</strong> All 12 SIF-407 tags already exist on the
-                SIF-405 PLC; if Sprint 4 capacity allows after user testing, coordinate with Abdullah to align 405
-                with 407's OEE/energy telemetry without breaking <code>/api/station/live</code>.
+                <strong>Record a 30–60 min real lab history session for both stations (<a href="https://xr2026-g5.atlassian.net/browse/SCRUM-77" target="_blank" rel="noopener">SCRUM-77</a>):</strong>
+                Capture continuous production cycles on both SIF-405 and SIF-407 into the unified InfluxDB bucket so
+                Ted's expanded 405 history and new 407 history endpoints (<code>SCRUM-79</code>) can be verified against
+                real lab data.
               </li>
               <li>
-                <strong>Act on IPP 1 peer reviews for IPP 2:</strong> Incorporate feedback from both peer reviews
-                (due 14 Dec) and document Sprint 4 user-test outcomes and final demo evidence in IPP 2.
+                <strong>Resolve external user-test findings &amp; extend to IPP 2 (<a href="https://xr2026-g5.atlassian.net/browse/SCRUM-108" target="_blank" rel="noopener">SCRUM-108</a>):</strong>
+                Fix any backend/API/stale-data edge cases found during our external lab user test (<code>SCRUM-93</code>)
+                and incorporate IPP 1 peer review feedback (due 14 Dec) into IPP 2.
               </li>
             </ul>
           </div>

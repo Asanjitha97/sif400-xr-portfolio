@@ -670,7 +670,7 @@ if (available) {
 
         <div class="gallery-grid">
           <figure class="evidence-card">
-            <img src="assets/nodered-sif405-data.jpg" alt="SIF-405 Data Sprint 3 Node-RED flow" />
+            <img src="assets/nodered-sif405-data.png" alt="SIF-405 Data Sprint 3 Node-RED flow" />
             <figcaption class="evidence-caption">
               <strong>SIF-405 Data (Sprint 3) Flow · SCRUM-56 / 57</strong>
               <span>4 OPC UA Items → OPC UA Client → Normalizer → InfluxDB &amp; Link Out</span>
@@ -694,7 +694,7 @@ if (available) {
           </figure>
 
           <figure class="evidence-card">
-            <img src="assets/nodered-sif407.jpg" alt="SIF-407 12-node Node-RED flow" />
+            <img src="assets/nodered-sif407.png" alt="SIF-407 12-node Node-RED flow" />
             <figcaption class="evidence-caption">
               <strong>SIF-407 12-Signal Pipeline · SCRUM-65 / 68</strong>
               <span>All 12 Siemens S7-1500 tags mapped to <code>/sif407</code> &amp; InfluxDB</span>
@@ -709,7 +709,7 @@ if (available) {
             </figcaption>
           </figure>
 
-          <figure class="evidence-card">
+          <figure class="evidence-card evidence-wide">
             <img src="assets/scrum68-overview.png" alt="SCRUM-68 live JSON vs InfluxDB verification overview" />
             <figcaption class="evidence-caption">
               <strong>SIF-407 Live vs. Stored Check · SCRUM-68</strong>
@@ -836,8 +836,15 @@ if (available) {
     <div class="lightbox-inner">
       <img id="lightboxImg" src="" alt="" />
       <div class="lightbox-bar">
-        <strong id="lightboxTitle"></strong>
-        <button id="lightboxClose" class="btn" type="button">Close (Esc)</button>
+        <div class="lightbox-meta">
+          <span id="lightboxCounter" class="mono"></span>
+          <strong id="lightboxTitle"></strong>
+        </div>
+        <div class="lightbox-controls">
+          <button id="lightboxPrev" class="btn" type="button" aria-label="Previous image">← Prev</button>
+          <button id="lightboxNext" class="btn" type="button" aria-label="Next image">Next →</button>
+          <button id="lightboxClose" class="btn btn-primary" type="button">Close (Esc)</button>
+        </div>
       </div>
     </div>
   </div>

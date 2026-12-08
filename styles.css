@@ -628,6 +628,12 @@ th {
   image-rendering: -webkit-optimize-contrast;
   display: block;
 }
+.evidence-card.evidence-wide {
+  grid-column: 1 / -1;
+}
+.evidence-card.evidence-wide img {
+  height: 340px;
+}
 .evidence-caption {
   padding: 14px;
 }
@@ -699,8 +705,28 @@ th {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   margin-top: 12px;
   gap: 12px;
+}
+.lightbox-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.lightbox-meta .mono {
+  font-size: 0.78rem;
+  color: var(--primary);
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--border-accent);
+  background: var(--primary-glow);
+}
+.lightbox-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 /* Footer */

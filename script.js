@@ -47,28 +47,43 @@ filterBtns.forEach(btn => {
   });
 });
 
-// Evidence Lightbox
+// Evidence Lightbox with Previous / Next navigation
 const lightbox = document.getElementById('lightbox');
 const lightboxImg = document.getElementById('lightboxImg');
 const lightboxTitle = document.getElementById('lightboxTitle');
+const lightboxCounter = document.getElementById('lightboxCounter');
+const lightboxPrev = document.getElementById('lightboxPrev');
+const lightboxNext = document.getElementById('lightboxNext');
 const lightboxClose = document.getElementById('lightboxClose');
 
-document.querySelectorAll('.evidence-card').forEach(card => {
-  card.addEventListener('click', () => {
-    const img = card.querySelector('img');
-    const title = card.querySelector('strong');
-    if (img && lightbox && lightboxImg) {
-      lightboxImg.src = img.src;
-      lightboxImg.alt = img.alt;
-      if (lightboxTitle && title) lightboxTitle.textContent = title.textContent;
-      lightbox.classList.add('open');
-    }
-  });
+const evidenceCards = Array.from(document.querySelectorAll('.evidence-card'));
+let currentIndex = 0;
+
+function showEvidence(index) {
+  if (!evidenceCards.length) return;
+  currentIndex = (index + evidenceCards.length) % evidenceCards.length;
+  const card = evidenceCards[currentIndex];
+  const img = card.querySelector('img');
+  const title = card.querySelector('strong');
+  if (img && lightboxImg) {
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+  }
+  if (lightboxTitle && title) lightboxTitle.textContent = title.textContent;
+  if (lightboxCounter) lightboxCounter.textContent = `${currentIndex + 1} / ${evidenceCards.length}`;
+  if (lightbox) lightbox.classList.add('open');
+}
+
+evidenceCards.forEach((card, idx) => {
+  card.addEventListener('click', () => showEvidence(idx));
 });
 
 function closeLightbox() {
   if (lightbox) lightbox.classList.remove('open');
 }
+
+if (lightboxPrev) lightboxPrev.addEventListener('click', () => showEvidence(currentIndex - 1));
+if (lightboxNext) lightboxNext.addEventListener('click', () => showEvidence(currentIndex + 1));
 if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
 if (lightbox) {
   lightbox.addEventListener('click', e => {
@@ -76,5 +91,8 @@ if (lightbox) {
   });
 }
 document.addEventListener('keydown', e => {
+  if (!lightbox || !lightbox.classList.contains('open')) return;
   if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') showEvidence(currentIndex - 1);
+  if (e.key === 'ArrowRight') showEvidence(currentIndex + 1);
 });

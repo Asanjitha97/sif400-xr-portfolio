@@ -181,6 +181,64 @@ code, pre, .mono {
   color: #090d16;
 }
 
+/* Highlighted Showcase CTA (Main Portfolio) */
+.btn-showcase {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--bg-surface), var(--bg-surface)) padding-box,
+    linear-gradient(120deg, var(--accent), var(--primary), var(--secondary), var(--accent)) border-box;
+  background-size: 100% 100%, 220% 220%;
+  color: var(--text);
+  font-weight: 700;
+  padding: 8px 16px;
+  box-shadow: 0 0 18px rgba(52, 211, 153, 0.22), 0 0 28px rgba(56, 189, 248, 0.14);
+  animation: showcaseBorder 4.5s ease infinite;
+}
+.btn-showcase::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(56, 189, 248, 0.22) 50%, transparent 75%);
+  transform: translateX(-120%);
+  transition: transform 0.65s ease;
+  pointer-events: none;
+}
+.btn-showcase:hover {
+  transform: translateY(-2px);
+  border-color: transparent;
+  background:
+    linear-gradient(var(--bg-surface-elevated), var(--bg-surface-elevated)) padding-box,
+    linear-gradient(120deg, var(--accent), var(--primary), var(--secondary), var(--accent)) border-box;
+  background-size: 100% 100%, 220% 220%;
+  box-shadow: 0 6px 26px rgba(52, 211, 153, 0.34), 0 0 32px rgba(56, 189, 248, 0.28);
+  text-decoration: none;
+}
+.btn-showcase:hover::before {
+  transform: translateX(120%);
+}
+.showcase-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+.showcase-arrow {
+  display: inline-block;
+  color: var(--accent);
+  font-weight: 800;
+  transition: transform 0.2s ease;
+}
+.btn-showcase:hover .showcase-arrow {
+  transform: translate(2px, -2px);
+}
+@keyframes showcaseBorder {
+  0%, 100% { background-position: 0 0, 0% 50%; }
+  50% { background-position: 0 0, 100% 50%; }
+}
+
 /* Hero */
 .hero {
   padding: 56px 0 40px;

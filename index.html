@@ -337,7 +337,7 @@
               <h4>SIF-407 OPC UA Discovery (12 Tags) &amp; Live-vs-InfluxDB Audit</h4>
               <p class="entry-detail">
                 <strong>What I did:</strong> Connected to SIF-407 (<code>opc.tcp://130.130.130.7:4840</code>, Siemens
-                S7-1500) in Prosys, documented all 12 exact NodeIds (<code>ns=3;s="MESCommunication"."..."</code>),
+                S7-1500) in Prosys, documented all 12 exact NodeIds,
                 data types, units, and live samples (status, OEE timers/units, and power metrics), handed them to
                 Eiríkur, and verified all 12 signals matched between live JSON (<code>/sif407</code>) and InfluxDB.
               </p>
@@ -348,7 +348,7 @@
                 individually eliminated downstream parsing mismatches.
               </p>
               <p class="entry-detail">
-                <strong>Evidence:</strong> Verified 12-tag table on <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-65" target="_blank" rel="noopener">SCRUM-65</a>; 13 InfluxDB/live verification screenshots attached on <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-68" target="_blank" rel="noopener">SCRUM-68</a>.
+                <strong>Evidence:</strong> Verified 12-tag table on <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-65" target="_blank" rel="noopener">SCRUM-65</a>, 13 InfluxDB/live verification screenshots attached on <a href="https://xr2026-g5.atlassian.net/browse/SCRUM-68" target="_blank" rel="noopener">SCRUM-68</a>.
               </p>
             </div>
 
@@ -390,7 +390,7 @@
               <h4>Prepare SIF-405 History Data &amp; Verify 30 / 120-Min Windows</h4>
               <p class="entry-detail">
                 <strong>What I did:</strong> Recorded live SIF-405 <code>busy</code> transitions and
-                <code>idle_time</code> in the lab (316 rows on 30 Nov + 656 rows on 1 Dec) to unblock Ted's
+                <code>idle_time</code> in the lab to unblock Ted's
                 <code>SCRUM-70</code> history calculations. Then generated and loaded a gap-free 120-minute (1 Hz,
                 28,824-row) synthetic square-cap dataset (refill alarm every 21 caps) into local InfluxDB and
                 verified <code>GET /api/station/history</code> for both 30- and 120-minute windows.
